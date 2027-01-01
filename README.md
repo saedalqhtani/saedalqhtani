@@ -1,58 +1,38 @@
-<div align="center">
+# Saeed Saud Al-Qahtani | سعيد سعود القحطاني
 
-# Saeed Saud Al-Qahtani · سعيد سعود القحطاني
+**Industrial Safety × AI — Dammam | السلامة الصناعية × الذكاء الاصطناعي — الدمام**
 
-**Founder, WPR NEXORA — AI-Powered Industrial Safety & Digital Work Permits**
+## نبذة
 
-[Kanz AI Portfolio](https://ka.nz/ai/saeedalqahtani) · [WPR ReadyPack](https://github.com/saedalqhtani/wpr-readypack) · [Live Demo](https://saedalqhtani.github.io/wpr-readypack/) · [LinkedIn](https://sa.linkedin.com/in/saeedsaudqahtani)
-
-</div>
-
----
+أنا سعيد سعود القحطاني، مستلم تصاريح عمل (Work Permit Receiver) وفاحص غازات في الدمام، المملكة العربية السعودية. لدي خبرة وتدريب في فحص الغازات، ومنها H2S، ومكافحة الحرائق والإسعافات الأولية. أبني نماذج أولية بالذكاء الاصطناعي للسلامة الصناعية دون كتابة الكثير من الشفرة، باستخدام Lovable وGemini API وGitHub Actions وTelegram.
 
 ## About
 
-I am a Saudi industrial safety professional and certified Work Permit Receiver, focused on digitizing permit-to-work and safety workflows with artificial intelligence. Through **WPR NEXORA**, I work on tools that support the Work Permit Receiver and help make permit procedures more consistent, traceable and auditable across Saudi Arabia's industrial and energy sector.
+I am a certified Work Permit Receiver and gas tester (including H2S), with training in fire fighting and first aid. I build no-code AI prototypes that support industrial safety. My tools help people organize information and learn; qualified personnel and facility procedures always govern safety decisions.
 
-My background is field-based: gas testing (including H2S), hazard assessment and energy isolation, built across operational roles with Halliburton, Nassir Hazza & Bros, and Saudi Arabian Kentz (Licensing & Permits Officer).
+## المشروع البارز | Featured project
 
-## Recognition
+**Digitizing Industrial Safety: The AI Work Permit Assistant** — an AI assistant for work permit processes, built at the Kanz AI Hackathon in July 2026. [ملف كنز | Kanz AI portfolio](https://ka.nz/ai/saeedalqahtani)
 
-| Recognition | Details |
+## الإنجازات والتعلّم | Recognition and learning
+
+| التاريخ — Date | الإنجاز — Recognition |
 | --- | --- |
-| **SAIF 2026 — Bronze Medal** (Rank 995) | Security and Innovation Fair, Riyadh, 24–26 November 2026 · ID SAIF140220 · IFIA-accredited · organized with the Ministry of Interior & Tuwaiq Academy |
-| **Kanz AI Hackathon — Gold Rating** | July 2026 · Certificate KANZ-ATT-B9130590EC · project: *Digitizing Industrial Safety: The AI Work Permit Assistant* |
-| **Guinness World Records AI lesson** | Participant (1 of 14,075), 15 July 2026 |
-| **SDAIA AI certificates** | July 2026 |
-| **Mercor — Introduction to Agents** | October 2026 · Certificate MRC-2026-36LYSBT3 |
+| نوفمبر 2026 | SAIF 2026, Riyadh — الميدالية البرونزية / Bronze Medal |
+| أكتوبر 2026 | Mercor — Introduction to Agents |
+| يوليو 2026 | Kanz AI Hackathon — تقييم ذهبي / Gold rating; Kanz AI advanced certificate |
+| يوليو 2026 | SDAIA — شهادات في الذكاء الاصطناعي / AI certificates |
+| 15 يوليو 2026 | Guinness World Records AI lesson — مشارك / participant |
 
-## Featured Project — WPR ReadyPack
+## الأدوات | Tools
 
-[**wpr-readypack**](https://github.com/saedalqhtani/wpr-readypack) — WPR ReadyPack: bilingual (Arabic/English) industrial Permit-to-Work (PTW) and HSE readiness kits by WPR NEXORA.
+Lovable · Gemini API · GitHub Actions · Telegram bots · Permit to Work (PTW) · Job Safety Analysis (JSA) · H2S safety
 
-- Bilingual PTW registers (Arabic RTL by default, with an English toggle)
-- Fail-closed gas-test validator
-- Offline mobile field app
-- GCC readiness forms
-- Worker relief cards in five languages
+## الحسابات الرسمية | Official profiles
 
-**Live:** https://saedalqhtani.github.io/wpr-readypack/
+- [LinkedIn](https://sa.linkedin.com/in/saeedsaudqahtani)
+- [Kanz AI Portfolio](https://ka.nz/ai/saeedalqahtani)
+- [YouTube](https://www.youtube.com/@saeedsaudnalqahtani9117)
+- [X](https://x.com/black_horse50)
 
-## Focus Areas
-
-- Digital Permit-to-Work (PTW) workflows
-- AI assistance for Work Permit Receivers
-- Gas testing and H2S safety
-- Energy isolation (LOTO) and hazard analysis
-- Readiness for industrial digital transformation in Saudi Arabia, including enterprise programs such as Aramco Digital
-
-## Credentials & Background
-
-- Certified Work Permit Receiver and gas tester (H2S, fire fighting, first aid)
-- Diploma in Crane Operation Technology — Saudi Petroleum Services Polytechnic, Dammam (GPA 4.46/5)
-- Dammam, Eastern Province, Saudi Arabia
-
-## Contact
-
-- Portfolio: https://ka.nz/ai/saeedalqahtani
-- LinkedIn: https://sa.linkedin.com/in/saeedsaudqahtani
+للتواصل المهني عبر LinkedIn. | For professional contact, use LinkedIn.
